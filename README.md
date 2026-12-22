@@ -46,14 +46,6 @@ As an AI-Native Full-Stack Developer and the University AI Hackathon '25 Champio
    ✨ Animated contribution activity graph
 ═══════════════════════════════════════════════════════════════════════-->
 
-## 📈 Contribution Activity Graph
-
-<div align="center">
-
-[![Rudra's Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=rudraprasad69&bg_color=0d1117&color=F77FBE&line=8b5cf6&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
 <!--═══════════════════════════════════════════════════════════════════════
    ✨ Animated snake (requires .github/workflows/snake.yml)
 ═══════════════════════════════════════════════════════════════════════-->
